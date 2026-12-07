@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-deep: #060A1C;
+  --bg-navy: #061E57;
+  --accent-blue: #265196;
+  --panel-white: #F2F2F3;
+  --text-slate: #3D4254;
+  --text-muted: #A3A5A8;
+}
+
+@layer base {
+  body {
+    background-color: var(--bg-deep);
+    color: var(--panel-white);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+@layer utilities {
+  .navy-gradient-card {
+    background: linear-gradient(135deg, #061E57 0%, #143678 52%, #265196 100%);
+    box-shadow: 0 20px 45px -15px rgba(6, 10, 28, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  }
+
+  .glass-surface {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .white-panel {
+    background-color: #FFFFFF;
+    color: #060A1C;
+    border-radius: 1.5rem;
+    box-shadow: 0 12px 32px -10px rgba(6, 10, 28, 0.35);
+  }
+
+  .soft-panel {
+    background-color: #F2F2F3;
+    color: #060A1C;
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 28px -10px rgba(6, 10, 28, 0.28);
+  }
+
+  .bubble-gradient {
+    background: radial-gradient(circle at 30% 25%, #3B73C9 0%, #265196 45%, #061E57 100%);
+    box-shadow: 0 14px 30px -10px rgba(38, 81, 150, 0.55), inset 0 2px 6px rgba(255, 255, 255, 0.25);
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #060A1C;
+}
+::-webkit-scrollbar-thumb {
+  background: #265196;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3B73C9;
+}

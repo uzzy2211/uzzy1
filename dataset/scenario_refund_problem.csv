@@ -1,0 +1,201 @@
+external_id,date,description,category,amount,transaction_type,status,vendor_or_customer,payment_method
+TXN-404-00001,2026-07-01,Cloud Infrastructure - AWS,Cloud Infrastructure,970.29,EXPENSE,SETTLED,AWS,ACH
+TXN-404-00002,2026-07-13,SaaS Subscriptions invoice - Cyberdyne,SaaS Subscriptions,621.79,REVENUE,SETTLED,Cyberdyne,Corporate Card
+TXN-404-00003,2026-07-02,Refund issued to Stark Industries,Customer Refund,438.77,REFUND,SETTLED,Stark Industries,Wire Transfer
+TXN-404-00004,2026-07-27,Enterprise Licensing invoice - Stark Industries,Enterprise Licensing,2882.59,REVENUE,SETTLED,Stark Industries,Stripe
+TXN-404-00005,2026-08-18,Enterprise Licensing invoice - Umbrella Corp,Enterprise Licensing,1050.83,REVENUE,SETTLED,Umbrella Corp,Corporate Card
+TXN-404-00006,2026-09-26,Refund issued to Cyberdyne,Customer Refund,1093.94,REFUND,SETTLED,Cyberdyne,Corporate Card
+TXN-404-00007,2026-07-07,Enterprise Licensing invoice - Wayne Enterprises,Enterprise Licensing,7129.63,REVENUE,SETTLED,Wayne Enterprises,ACH
+TXN-404-00008,2026-09-06,Refund issued to Globex Inc,Customer Refund,568.08,REFUND,SETTLED,Globex Inc,Corporate Card
+TXN-404-00009,2026-08-02,API Usage invoice - Globex Inc,API Usage,2529.46,REVENUE,SETTLED,Globex Inc,Stripe
+TXN-404-00010,2026-07-15,API Usage invoice - Umbrella Corp,API Usage,8372.19,REVENUE,SETTLED,Umbrella Corp,Stripe
+TXN-404-00011,2026-07-05,SaaS Subscriptions invoice - Stark Industries,SaaS Subscriptions,8068.49,REVENUE,SETTLED,Stark Industries,ACH
+TXN-404-00012,2026-11-01,Enterprise Licensing invoice - Globex Inc,Enterprise Licensing,4219.09,REVENUE,SETTLED,Globex Inc,Stripe
+TXN-404-00013,2026-11-14,Refund issued to Umbrella Corp,Customer Refund,1866.02,REFUND,SETTLED,Umbrella Corp,Stripe
+TXN-404-00014,2026-08-12,Enterprise Licensing invoice - Wayne Enterprises,Enterprise Licensing,2275.27,REVENUE,SETTLED,Wayne Enterprises,Wire Transfer
+TXN-404-00015,2026-08-12,ANOMALOUS SPIKE: Cloud Infrastructure emergency charge,Cloud Infrastructure,15723.85,EXPENSE,SETTLED,AWS,Corporate Card
+TXN-404-00016,2026-07-14,Office & Travel - Figma,Office & Travel,871.12,EXPENSE,SETTLED,Figma,Stripe
+TXN-404-00017,2026-10-31,API Usage invoice - Cyberdyne,API Usage,4291.47,REVENUE,SETTLED,Cyberdyne,Corporate Card
+TXN-404-00018,2026-08-01,Refund issued to Initech,Customer Refund,979.28,REFUND,SETTLED,Initech,ACH
+TXN-404-00019,2026-06-29,Consulting Services invoice - Cyberdyne,Consulting Services,4490.10,REVENUE,PENDING,Cyberdyne,ACH
+TXN-404-00020,2026-10-18,SaaS Subscriptions invoice - Initech,SaaS Subscriptions,6081.02,REVENUE,PENDING,Initech,Stripe
+TXN-404-00021,2026-06-28,Office & Travel - Google Cloud,Office & Travel,419.30,EXPENSE,SETTLED,Google Cloud,Stripe
+TXN-404-00022,2026-11-17,SaaS Subscriptions invoice - Wayne Enterprises,SaaS Subscriptions,1441.93,REVENUE,SETTLED,Wayne Enterprises,Corporate Card
+TXN-404-00023,2026-08-10,SaaS Subscriptions invoice - Umbrella Corp,SaaS Subscriptions,6647.28,REVENUE,SETTLED,Umbrella Corp,Wire Transfer
+TXN-404-00024,2026-08-05,Software & Tools - AWS,Software & Tools,1305.20,EXPENSE,SETTLED,AWS,ACH
+TXN-404-00025,2026-07-15,Refund issued to Wayne Enterprises,Customer Refund,1401.26,REFUND,SETTLED,Wayne Enterprises,ACH
+TXN-404-00026,2026-06-30,Refund issued to Stark Industries,Customer Refund,1072.91,REFUND,SETTLED,Stark Industries,ACH
+TXN-404-00027,2026-09-12,API Usage invoice - Umbrella Corp,API Usage,4540.88,REVENUE,SETTLED,Umbrella Corp,Wire Transfer
+TXN-404-00028,2026-10-01,Payroll - Deloitte Legal,Payroll,4811.07,EXPENSE,SETTLED,Deloitte Legal,ACH
+TXN-404-00029,2026-07-19,Refund issued to Wayne Enterprises,Customer Refund,846.97,REFUND,SETTLED,Wayne Enterprises,Corporate Card
+TXN-404-00030,2026-07-20,Payroll - AWS,Payroll,4646.25,EXPENSE,SETTLED,AWS,Corporate Card
+TXN-404-00031,2026-11-08,API Usage invoice - Cyberdyne,API Usage,4898.96,REVENUE,SETTLED,Cyberdyne,Stripe
+TXN-404-00032,2026-07-18,Consulting Services invoice - Globex Inc,Consulting Services,5353.75,REVENUE,SETTLED,Globex Inc,Stripe
+TXN-404-00033,2026-08-09,Refund issued to Initech,Customer Refund,349.25,REFUND,SETTLED,Initech,Wire Transfer
+TXN-404-00034,2026-07-18,Enterprise Licensing invoice - Cyberdyne,Enterprise Licensing,3693.07,REVENUE,SETTLED,Cyberdyne,Stripe
+TXN-404-00035,2026-11-29,Enterprise Licensing invoice - Stark Industries,Enterprise Licensing,6036.85,REVENUE,SETTLED,Stark Industries,Wire Transfer
+TXN-404-00036,2026-10-24,Consulting Services invoice - Cyberdyne,Consulting Services,4364.20,REVENUE,SETTLED,Cyberdyne,Wire Transfer
+TXN-404-00037,2026-11-22,Consulting Services invoice - Initech,Consulting Services,7449.10,REVENUE,SETTLED,Initech,Stripe
+TXN-404-00038,2026-07-15,Office & Travel - Meta Ads,Office & Travel,732.88,EXPENSE,SETTLED,Meta Ads,Wire Transfer
+TXN-404-00039,2026-07-10,Payroll - Datadog,Payroll,4940.40,EXPENSE,SETTLED,Datadog,Wire Transfer
+TXN-404-00040,2026-07-03,Refund issued to Wayne Enterprises,Customer Refund,1427.89,REFUND,SETTLED,Wayne Enterprises,ACH
+TXN-404-00041,2026-10-17,Office & Travel - Meta Ads,Office & Travel,676.08,EXPENSE,SETTLED,Meta Ads,ACH
+TXN-404-00042,2026-08-01,ANOMALOUS SPIKE: Marketing & Ads emergency charge,Marketing & Ads,27653.09,EXPENSE,SETTLED,Unverified Ad Agency,Stripe
+TXN-404-00043,2026-07-20,Software & Tools - AWS,Software & Tools,607.16,EXPENSE,SETTLED,AWS,Stripe
+TXN-404-00044,2026-06-25,Refund issued to Acme Corp,Customer Refund,1885.17,REFUND,SETTLED,Acme Corp,Stripe
+TXN-404-00045,2026-09-28,SaaS Subscriptions invoice - Initech,SaaS Subscriptions,3598.54,REVENUE,SETTLED,Initech,Wire Transfer
+TXN-404-00046,2026-10-28,Enterprise Licensing invoice - Globex Inc,Enterprise Licensing,5184.85,REVENUE,SETTLED,Globex Inc,Stripe
+TXN-404-00047,2026-08-24,Legal & Compliance - Deloitte Legal,Legal & Compliance,692.18,EXPENSE,SETTLED,Deloitte Legal,Corporate Card
+TXN-404-00048,2026-07-02,Payroll - Figma,Payroll,6534.35,EXPENSE,PENDING,Figma,Stripe
+TXN-404-00049,2026-10-25,Refund issued to Initech,Customer Refund,1634.96,REFUND,SETTLED,Initech,ACH
+TXN-404-00050,2026-11-13,SaaS Subscriptions invoice - Umbrella Corp,SaaS Subscriptions,3528.69,REVENUE,PENDING,Umbrella Corp,Corporate Card
+TXN-404-00051,2026-08-27,Office & Travel - Deloitte Legal,Office & Travel,445.64,EXPENSE,SETTLED,Deloitte Legal,Wire Transfer
+TXN-404-00052,2026-09-18,Refund issued to Umbrella Corp,Customer Refund,576.25,REFUND,SETTLED,Umbrella Corp,ACH
+TXN-404-00053,2026-07-06,Software & Tools - Google Cloud,Software & Tools,1064.03,EXPENSE,PENDING,Google Cloud,ACH
+TXN-404-00054,2026-07-05,Refund issued to Wayne Enterprises,Customer Refund,637.13,REFUND,SETTLED,Wayne Enterprises,Corporate Card
+TXN-404-00055,2026-09-20,Refund issued to Initech,Customer Refund,1879.32,REFUND,SETTLED,Initech,ACH
+TXN-404-00056,2026-07-25,Enterprise Licensing invoice - Globex Inc,Enterprise Licensing,7255.45,REVENUE,SETTLED,Globex Inc,Corporate Card
+TXN-404-00057,2026-07-10,SaaS Subscriptions invoice - Globex Inc,SaaS Subscriptions,3738.24,REVENUE,PENDING,Globex Inc,Corporate Card
+TXN-404-00058,2026-11-13,SaaS Subscriptions invoice - Stark Industries,SaaS Subscriptions,2931.73,REVENUE,PENDING,Stark Industries,Corporate Card
+TXN-404-00059,2026-06-12,Refund issued to Stark Industries,Customer Refund,1383.82,REFUND,SETTLED,Stark Industries,Corporate Card
+TXN-404-00060,2026-06-17,API Usage invoice - Acme Corp,API Usage,8035.79,REVENUE,SETTLED,Acme Corp,Wire Transfer
+TXN-404-00061,2026-09-29,Payroll - Figma,Payroll,4506.43,EXPENSE,SETTLED,Figma,Wire Transfer
+TXN-404-00062,2026-08-31,SaaS Subscriptions invoice - Initech,SaaS Subscriptions,2643.01,REVENUE,SETTLED,Initech,Wire Transfer
+TXN-404-00063,2026-07-13,Consulting Services invoice - Globex Inc,Consulting Services,4878.12,REVENUE,SETTLED,Globex Inc,Stripe
+TXN-404-00064,2026-10-20,Refund issued to Globex Inc,Customer Refund,1218.52,REFUND,SETTLED,Globex Inc,Wire Transfer
+TXN-404-00065,2026-07-04,Refund issued to Umbrella Corp,Customer Refund,489.17,REFUND,SETTLED,Umbrella Corp,Wire Transfer
+TXN-404-00066,2026-10-11,Refund issued to Stark Industries,Customer Refund,1682.07,REFUND,SETTLED,Stark Industries,ACH
+TXN-404-00067,2026-06-29,Consulting Services invoice - Globex Inc,Consulting Services,3630.64,REVENUE,SETTLED,Globex Inc,Corporate Card
+TXN-404-00068,2026-10-21,Marketing & Ads - AWS,Marketing & Ads,1496.83,EXPENSE,SETTLED,AWS,Wire Transfer
+TXN-404-00069,2026-08-03,SaaS Subscriptions invoice - Wayne Enterprises,SaaS Subscriptions,1808.40,REVENUE,SETTLED,Wayne Enterprises,Stripe
+TXN-404-00070,2026-11-01,API Usage invoice - Wayne Enterprises,API Usage,3116.54,REVENUE,SETTLED,Wayne Enterprises,Stripe
+TXN-404-00071,2026-07-22,Consulting Services invoice - Wayne Enterprises,Consulting Services,5660.20,REVENUE,SETTLED,Wayne Enterprises,Corporate Card
+TXN-404-00072,2026-11-16,Marketing & Ads - AWS,Marketing & Ads,1280.12,EXPENSE,SETTLED,AWS,Corporate Card
+TXN-404-00073,2026-08-16,Legal & Compliance - Figma,Legal & Compliance,1244.84,EXPENSE,PENDING,Figma,Wire Transfer
+TXN-404-00074,2026-07-15,Enterprise Licensing invoice - Umbrella Corp,Enterprise Licensing,2276.54,REVENUE,SETTLED,Umbrella Corp,ACH
+TXN-404-00075,2026-10-27,Enterprise Licensing invoice - Globex Inc,Enterprise Licensing,7606.57,REVENUE,SETTLED,Globex Inc,Stripe
+TXN-404-00076,2026-08-15,SaaS Subscriptions invoice - Umbrella Corp,SaaS Subscriptions,6027.37,REVENUE,SETTLED,Umbrella Corp,Wire Transfer
+TXN-404-00077,2026-09-30,Refund issued to Cyberdyne,Customer Refund,532.35,REFUND,SETTLED,Cyberdyne,ACH
+TXN-404-00078,2026-09-14,SaaS Subscriptions invoice - Umbrella Corp,SaaS Subscriptions,6687.97,REVENUE,SETTLED,Umbrella Corp,Stripe
+TXN-404-00079,2026-12-06,API Usage invoice - Cyberdyne,API Usage,3197.57,REVENUE,PENDING,Cyberdyne,Corporate Card
+TXN-404-00080,2026-06-16,Refund issued to Initech,Customer Refund,533.71,REFUND,SETTLED,Initech,Stripe
+TXN-404-00081,2026-08-30,Enterprise Licensing invoice - Acme Corp,Enterprise Licensing,6377.15,REVENUE,PENDING,Acme Corp,Wire Transfer
+TXN-404-00082,2026-09-12,Refund issued to Acme Corp,Customer Refund,1818.74,REFUND,SETTLED,Acme Corp,Corporate Card
+TXN-404-00083,2026-07-10,Marketing & Ads - Google Cloud,Marketing & Ads,1018.60,EXPENSE,SETTLED,Google Cloud,ACH
+TXN-404-00084,2026-08-26,SaaS Subscriptions invoice - Umbrella Corp,SaaS Subscriptions,2092.05,REVENUE,SETTLED,Umbrella Corp,ACH
+TXN-404-00085,2026-10-08,Payroll - Datadog,Payroll,3345.13,EXPENSE,SETTLED,Datadog,Corporate Card
+TXN-404-00086,2026-08-19,Payroll - Deloitte Legal,Payroll,2323.27,EXPENSE,SETTLED,Deloitte Legal,Corporate Card
+TXN-404-00087,2026-07-19,API Usage invoice - Umbrella Corp,API Usage,2455.03,REVENUE,SETTLED,Umbrella Corp,Corporate Card
+TXN-404-00088,2026-09-22,ANOMALOUS SPIKE: Marketing & Ads emergency charge,Marketing & Ads,17777.26,EXPENSE,SETTLED,Unverified Ad Agency,Corporate Card
+TXN-404-00089,2026-07-07,Consulting Services invoice - Globex Inc,Consulting Services,6049.45,REVENUE,SETTLED,Globex Inc,ACH
+TXN-404-00090,2026-06-12,Enterprise Licensing invoice - Acme Corp,Enterprise Licensing,5538.78,REVENUE,SETTLED,Acme Corp,ACH
+TXN-404-00091,2026-07-07,SaaS Subscriptions invoice - Globex Inc,SaaS Subscriptions,5065.05,REVENUE,SETTLED,Globex Inc,ACH
+TXN-404-00092,2026-11-03,Enterprise Licensing invoice - Umbrella Corp,Enterprise Licensing,7667.31,REVENUE,SETTLED,Umbrella Corp,Corporate Card
+TXN-404-00093,2026-11-03,Office & Travel - AWS,Office & Travel,1404.22,EXPENSE,SETTLED,AWS,Wire Transfer
+TXN-404-00094,2026-06-18,Refund issued to Umbrella Corp,Customer Refund,1285.70,REFUND,SETTLED,Umbrella Corp,Stripe
+TXN-404-00095,2026-09-13,SaaS Subscriptions invoice - Globex Inc,SaaS Subscriptions,6079.70,REVENUE,SETTLED,Globex Inc,Corporate Card
+TXN-404-00096,2026-06-12,Software & Tools - Google Cloud,Software & Tools,647.02,EXPENSE,SETTLED,Google Cloud,Stripe
+TXN-404-00097,2026-12-03,Refund issued to Cyberdyne,Customer Refund,1896.89,REFUND,SETTLED,Cyberdyne,ACH
+TXN-404-00098,2026-10-09,Enterprise Licensing invoice - Globex Inc,Enterprise Licensing,6327.68,REVENUE,SETTLED,Globex Inc,Corporate Card
+TXN-404-00099,2026-06-26,Consulting Services invoice - Umbrella Corp,Consulting Services,3732.77,REVENUE,SETTLED,Umbrella Corp,Corporate Card
+TXN-404-00100,2026-10-17,Consulting Services invoice - Acme Corp,Consulting Services,7282.03,REVENUE,SETTLED,Acme Corp,ACH
+TXN-404-00101,2026-07-13,Cloud Infrastructure - Figma,Cloud Infrastructure,770.83,EXPENSE,PENDING,Figma,Corporate Card
+TXN-404-00102,2026-07-11,Legal & Compliance - Meta Ads,Legal & Compliance,979.09,EXPENSE,SETTLED,Meta Ads,Wire Transfer
+TXN-404-00103,2026-08-31,Refund issued to Umbrella Corp,Customer Refund,1214.53,REFUND,SETTLED,Umbrella Corp,Wire Transfer
+TXN-404-00104,2026-06-17,SaaS Subscriptions invoice - Umbrella Corp,SaaS Subscriptions,4750.10,REVENUE,SETTLED,Umbrella Corp,ACH
+TXN-404-00105,2026-10-28,Refund issued to Wayne Enterprises,Customer Refund,506.28,REFUND,SETTLED,Wayne Enterprises,Wire Transfer
+TXN-404-00106,2026-10-19,API Usage invoice - Globex Inc,API Usage,2356.66,REVENUE,SETTLED,Globex Inc,Wire Transfer
+TXN-404-00107,2026-08-21,Legal & Compliance - Gusto Payroll,Legal & Compliance,1219.26,EXPENSE,SETTLED,Gusto Payroll,Stripe
+TXN-404-00108,2026-07-06,Consulting Services invoice - Acme Corp,Consulting Services,2703.99,REVENUE,SETTLED,Acme Corp,Corporate Card
+TXN-404-00109,2026-07-18,Enterprise Licensing invoice - Cyberdyne,Enterprise Licensing,6248.92,REVENUE,SETTLED,Cyberdyne,Corporate Card
+TXN-404-00110,2026-08-22,Office & Travel - Gusto Payroll,Office & Travel,604.67,EXPENSE,SETTLED,Gusto Payroll,Stripe
+TXN-404-00111,2026-06-17,Consulting Services invoice - Initech,Consulting Services,6978.82,REVENUE,SETTLED,Initech,Wire Transfer
+TXN-404-00112,2026-10-19,Refund issued to Stark Industries,Customer Refund,1582.34,REFUND,SETTLED,Stark Industries,Corporate Card
+TXN-404-00113,2026-09-06,API Usage invoice - Globex Inc,API Usage,4067.06,REVENUE,SETTLED,Globex Inc,Stripe
+TXN-404-00114,2026-10-13,Enterprise Licensing invoice - Wayne Enterprises,Enterprise Licensing,4759.15,REVENUE,SETTLED,Wayne Enterprises,ACH
+TXN-404-00115,2026-07-17,Payroll - Datadog,Payroll,3325.71,EXPENSE,SETTLED,Datadog,ACH
+TXN-404-00116,2026-07-12,Refund issued to Wayne Enterprises,Customer Refund,1009.65,REFUND,SETTLED,Wayne Enterprises,ACH
+TXN-404-00117,2026-10-05,Enterprise Licensing invoice - Wayne Enterprises,Enterprise Licensing,706.78,REVENUE,PENDING,Wayne Enterprises,ACH
+TXN-404-00118,2026-11-24,Refund issued to Umbrella Corp,Customer Refund,1792.76,REFUND,SETTLED,Umbrella Corp,Stripe
+TXN-404-00119,2026-08-31,Refund issued to Cyberdyne,Customer Refund,593.73,REFUND,SETTLED,Cyberdyne,Stripe
+TXN-404-00120,2026-12-03,Consulting Services invoice - Acme Corp,Consulting Services,3559.70,REVENUE,SETTLED,Acme Corp,Wire Transfer
+TXN-404-00121,2026-09-18,Refund issued to Initech,Customer Refund,1652.85,REFUND,SETTLED,Initech,Wire Transfer
+TXN-404-00122,2026-11-23,Refund issued to Cyberdyne,Customer Refund,1308.16,REFUND,SETTLED,Cyberdyne,Corporate Card
+TXN-404-00123,2026-07-14,Enterprise Licensing invoice - Acme Corp,Enterprise Licensing,1327.75,REVENUE,SETTLED,Acme Corp,Wire Transfer
+TXN-404-00124,2026-06-10,Software & Tools - Meta Ads,Software & Tools,1319.09,EXPENSE,SETTLED,Meta Ads,Corporate Card
+TXN-404-00125,2026-06-29,Enterprise Licensing invoice - Cyberdyne,Enterprise Licensing,3252.74,REVENUE,SETTLED,Cyberdyne,Corporate Card
+TXN-404-00126,2026-10-11,Consulting Services invoice - Umbrella Corp,Consulting Services,7399.21,REVENUE,SETTLED,Umbrella Corp,Stripe
+TXN-404-00127,2026-10-27,SaaS Subscriptions invoice - Wayne Enterprises,SaaS Subscriptions,4921.80,REVENUE,SETTLED,Wayne Enterprises,ACH
+TXN-404-00128,2026-11-19,Refund issued to Umbrella Corp,Customer Refund,514.97,REFUND,SETTLED,Umbrella Corp,Stripe
+TXN-404-00129,2026-11-12,Consulting Services invoice - Initech,Consulting Services,7657.99,REVENUE,SETTLED,Initech,Wire Transfer
+TXN-404-00130,2026-08-01,ANOMALOUS SPIKE: Marketing & Ads emergency charge,Marketing & Ads,25390.08,EXPENSE,SETTLED,Unverified Ad Agency,Stripe
+TXN-404-00131,2026-06-21,Payroll - AWS,Payroll,4114.99,EXPENSE,SETTLED,AWS,Corporate Card
+TXN-404-00132,2026-06-28,Refund issued to Globex Inc,Customer Refund,1676.09,REFUND,SETTLED,Globex Inc,Stripe
+TXN-404-00133,2026-11-24,Consulting Services invoice - Cyberdyne,Consulting Services,1298.32,REVENUE,SETTLED,Cyberdyne,Wire Transfer
+TXN-404-00134,2026-09-16,Marketing & Ads - Datadog,Marketing & Ads,592.96,EXPENSE,SETTLED,Datadog,ACH
+TXN-404-00135,2026-08-23,Enterprise Licensing invoice - Initech,Enterprise Licensing,6999.40,REVENUE,SETTLED,Initech,Corporate Card
+TXN-404-00136,2026-10-15,Consulting Services invoice - Stark Industries,Consulting Services,7544.68,REVENUE,SETTLED,Stark Industries,Stripe
+TXN-404-00137,2026-07-23,Enterprise Licensing invoice - Acme Corp,Enterprise Licensing,2135.56,REVENUE,SETTLED,Acme Corp,Wire Transfer
+TXN-404-00138,2026-11-15,Marketing & Ads - Google Cloud,Marketing & Ads,986.22,EXPENSE,SETTLED,Google Cloud,Corporate Card
+TXN-404-00139,2026-10-02,API Usage invoice - Acme Corp,API Usage,6759.69,REVENUE,SETTLED,Acme Corp,ACH
+TXN-404-00140,2026-10-26,Enterprise Licensing invoice - Acme Corp,Enterprise Licensing,8168.45,REVENUE,SETTLED,Acme Corp,ACH
+TXN-404-00141,2026-12-04,API Usage invoice - Initech,API Usage,3763.03,REVENUE,SETTLED,Initech,Wire Transfer
+TXN-404-00142,2026-07-13,Enterprise Licensing invoice - Acme Corp,Enterprise Licensing,6314.44,REVENUE,SETTLED,Acme Corp,Stripe
+TXN-404-00143,2026-12-03,SaaS Subscriptions invoice - Globex Inc,SaaS Subscriptions,2353.60,REVENUE,SETTLED,Globex Inc,ACH
+TXN-404-00144,2026-10-05,Refund issued to Acme Corp,Customer Refund,1706.79,REFUND,SETTLED,Acme Corp,Corporate Card
+TXN-404-00145,2026-11-07,Software & Tools - Gusto Payroll,Software & Tools,978.51,EXPENSE,SETTLED,Gusto Payroll,Corporate Card
+TXN-404-00146,2026-07-18,Consulting Services invoice - Wayne Enterprises,Consulting Services,7360.07,REVENUE,SETTLED,Wayne Enterprises,ACH
+TXN-404-00147,2026-06-11,SaaS Subscriptions invoice - Umbrella Corp,SaaS Subscriptions,5134.73,REVENUE,SETTLED,Umbrella Corp,Wire Transfer
+TXN-404-00148,2026-09-14,Payroll - Deloitte Legal,Payroll,6673.13,EXPENSE,PENDING,Deloitte Legal,ACH
+TXN-404-00149,2026-06-28,Payroll - Deloitte Legal,Payroll,4166.86,EXPENSE,SETTLED,Deloitte Legal,Wire Transfer
+TXN-404-00150,2026-10-07,Refund issued to Wayne Enterprises,Customer Refund,1013.76,REFUND,SETTLED,Wayne Enterprises,ACH
+TXN-404-00151,2026-10-21,Consulting Services invoice - Cyberdyne,Consulting Services,885.26,REVENUE,SETTLED,Cyberdyne,Stripe
+TXN-404-00152,2026-08-21,Refund issued to Initech,Customer Refund,471.42,REFUND,SETTLED,Initech,Corporate Card
+TXN-404-00153,2026-06-11,Office & Travel - Datadog,Office & Travel,507.70,EXPENSE,SETTLED,Datadog,ACH
+TXN-404-00154,2026-08-25,Refund issued to Globex Inc,Customer Refund,125.28,REFUND,SETTLED,Globex Inc,ACH
+TXN-404-00155,2026-10-17,SaaS Subscriptions invoice - Globex Inc,SaaS Subscriptions,4320.77,REVENUE,SETTLED,Globex Inc,Corporate Card
+TXN-404-00156,2026-11-21,SaaS Subscriptions invoice - Cyberdyne,SaaS Subscriptions,2666.65,REVENUE,SETTLED,Cyberdyne,Stripe
+TXN-404-00157,2026-09-16,Consulting Services invoice - Umbrella Corp,Consulting Services,4302.26,REVENUE,SETTLED,Umbrella Corp,Wire Transfer
+TXN-404-00158,2026-09-06,Software & Tools - Datadog,Software & Tools,639.79,EXPENSE,SETTLED,Datadog,Wire Transfer
+TXN-404-00159,2026-10-28,SaaS Subscriptions invoice - Acme Corp,SaaS Subscriptions,4582.88,REVENUE,PENDING,Acme Corp,Stripe
+TXN-404-00160,2026-06-24,API Usage invoice - Umbrella Corp,API Usage,2624.91,REVENUE,SETTLED,Umbrella Corp,Corporate Card
+TXN-404-00161,2026-09-02,Refund issued to Cyberdyne,Customer Refund,205.33,REFUND,SETTLED,Cyberdyne,Stripe
+TXN-404-00162,2026-11-21,Office & Travel - AWS,Office & Travel,1024.57,EXPENSE,SETTLED,AWS,ACH
+TXN-404-00163,2026-11-26,SaaS Subscriptions invoice - Globex Inc,SaaS Subscriptions,6825.63,REVENUE,SETTLED,Globex Inc,Stripe
+TXN-404-00164,2026-08-02,Enterprise Licensing invoice - Stark Industries,Enterprise Licensing,4112.42,REVENUE,SETTLED,Stark Industries,Wire Transfer
+TXN-404-00165,2026-07-14,SaaS Subscriptions invoice - Cyberdyne,SaaS Subscriptions,2952.36,REVENUE,SETTLED,Cyberdyne,ACH
+TXN-404-00166,2026-10-20,Enterprise Licensing invoice - Initech,Enterprise Licensing,1897.43,REVENUE,SETTLED,Initech,Wire Transfer
+TXN-404-00167,2026-07-29,Software & Tools - Figma,Software & Tools,1394.07,EXPENSE,SETTLED,Figma,Corporate Card
+TXN-404-00168,2026-10-16,Refund issued to Stark Industries,Customer Refund,529.92,REFUND,SETTLED,Stark Industries,Corporate Card
+TXN-404-00169,2026-10-29,Cloud Infrastructure - Meta Ads,Cloud Infrastructure,1353.70,EXPENSE,SETTLED,Meta Ads,Stripe
+TXN-404-00170,2026-06-16,Refund issued to Globex Inc,Customer Refund,731.39,REFUND,SETTLED,Globex Inc,Corporate Card
+TXN-404-00171,2026-06-25,Refund issued to Wayne Enterprises,Customer Refund,1090.53,REFUND,SETTLED,Wayne Enterprises,Wire Transfer
+TXN-404-00172,2026-10-21,Consulting Services invoice - Cyberdyne,Consulting Services,2839.47,REVENUE,SETTLED,Cyberdyne,Corporate Card
+TXN-404-00173,2026-07-10,Payroll - Google Cloud,Payroll,5307.66,EXPENSE,SETTLED,Google Cloud,Wire Transfer
+TXN-404-00174,2026-10-12,Refund issued to Globex Inc,Customer Refund,1346.30,REFUND,SETTLED,Globex Inc,Stripe
+TXN-404-00175,2026-10-22,Enterprise Licensing invoice - Wayne Enterprises,Enterprise Licensing,6072.89,REVENUE,SETTLED,Wayne Enterprises,Corporate Card
+TXN-404-00176,2026-11-14,SaaS Subscriptions invoice - Initech,SaaS Subscriptions,1431.32,REVENUE,SETTLED,Initech,Stripe
+TXN-404-00177,2026-10-27,Consulting Services invoice - Wayne Enterprises,Consulting Services,3734.31,REVENUE,SETTLED,Wayne Enterprises,Wire Transfer
+TXN-404-00178,2026-10-11,API Usage invoice - Wayne Enterprises,API Usage,7413.49,REVENUE,SETTLED,Wayne Enterprises,Stripe
+TXN-404-00179,2026-09-08,Consulting Services invoice - Umbrella Corp,Consulting Services,3960.63,REVENUE,SETTLED,Umbrella Corp,ACH
+TXN-404-00180,2026-11-24,Refund issued to Wayne Enterprises,Customer Refund,1570.32,REFUND,SETTLED,Wayne Enterprises,Stripe
+TXN-404-00181,2026-11-19,Consulting Services invoice - Globex Inc,Consulting Services,5383.00,REVENUE,SETTLED,Globex Inc,Stripe
+TXN-404-00182,2026-10-07,Refund issued to Umbrella Corp,Customer Refund,1491.92,REFUND,SETTLED,Umbrella Corp,Stripe
+TXN-404-00183,2026-08-27,API Usage invoice - Umbrella Corp,API Usage,7234.69,REVENUE,SETTLED,Umbrella Corp,Wire Transfer
+TXN-404-00184,2026-11-20,SaaS Subscriptions invoice - Initech,SaaS Subscriptions,4894.44,REVENUE,SETTLED,Initech,ACH
+TXN-404-00185,2026-06-14,Enterprise Licensing invoice - Umbrella Corp,Enterprise Licensing,4521.35,REVENUE,SETTLED,Umbrella Corp,Wire Transfer
+TXN-404-00186,2026-11-07,Consulting Services invoice - Acme Corp,Consulting Services,6884.70,REVENUE,SETTLED,Acme Corp,Stripe
+TXN-404-00187,2026-08-30,Refund issued to Stark Industries,Customer Refund,1286.52,REFUND,SETTLED,Stark Industries,Stripe
+TXN-404-00188,2026-06-24,Enterprise Licensing invoice - Initech,Enterprise Licensing,3145.93,REVENUE,SETTLED,Initech,Wire Transfer
+TXN-404-00189,2026-08-11,Enterprise Licensing invoice - Umbrella Corp,Enterprise Licensing,7202.80,REVENUE,SETTLED,Umbrella Corp,Wire Transfer
+TXN-404-00190,2026-10-03,Refund issued to Acme Corp,Customer Refund,1787.38,REFUND,SETTLED,Acme Corp,Stripe
+TXN-404-00191,2026-10-09,Refund issued to Initech,Customer Refund,1147.15,REFUND,SETTLED,Initech,ACH
+TXN-404-00192,2026-11-10,Payroll - Deloitte Legal,Payroll,3793.34,EXPENSE,SETTLED,Deloitte Legal,Wire Transfer
+TXN-404-00193,2026-07-12,Refund issued to Cyberdyne,Customer Refund,1044.29,REFUND,SETTLED,Cyberdyne,Corporate Card
+TXN-404-00194,2026-06-17,SaaS Subscriptions invoice - Initech,SaaS Subscriptions,3197.87,REVENUE,SETTLED,Initech,ACH
+TXN-404-00195,2026-08-14,API Usage invoice - Stark Industries,API Usage,2623.02,REVENUE,PENDING,Stark Industries,Stripe
+TXN-404-00196,2026-08-02,Enterprise Licensing invoice - Stark Industries,Enterprise Licensing,1741.70,REVENUE,SETTLED,Stark Industries,ACH
+TXN-404-00197,2026-07-28,Refund issued to Cyberdyne,Customer Refund,610.40,REFUND,SETTLED,Cyberdyne,Wire Transfer
+TXN-404-00198,2026-06-20,Enterprise Licensing invoice - Umbrella Corp,Enterprise Licensing,1098.22,REVENUE,SETTLED,Umbrella Corp,ACH
+TXN-404-00199,2026-09-12,Refund issued to Stark Industries,Customer Refund,1029.03,REFUND,SETTLED,Stark Industries,Corporate Card
+TXN-404-00200,2026-09-25,Payroll - Meta Ads,Payroll,4411.08,EXPENSE,SETTLED,Meta Ads,Stripe

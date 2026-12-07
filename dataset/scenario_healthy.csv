@@ -1,0 +1,181 @@
+external_id,date,description,category,amount,transaction_type,status,vendor_or_customer,payment_method
+TXN-202-00001,2026-09-15,Software & Tools - Meta Ads,Software & Tools,1375.30,EXPENSE,SETTLED,Meta Ads,Stripe
+TXN-202-00002,2026-09-26,API Usage invoice - Globex Inc,API Usage,740.43,REVENUE,SETTLED,Globex Inc,Wire Transfer
+TXN-202-00003,2026-10-13,Legal & Compliance - Gusto Payroll,Legal & Compliance,976.18,EXPENSE,SETTLED,Gusto Payroll,Corporate Card
+TXN-202-00004,2026-07-11,SaaS Subscriptions invoice - Umbrella Corp,SaaS Subscriptions,4654.88,REVENUE,SETTLED,Umbrella Corp,Corporate Card
+TXN-202-00005,2026-10-13,SaaS Subscriptions invoice - Wayne Enterprises,SaaS Subscriptions,7937.04,REVENUE,SETTLED,Wayne Enterprises,Stripe
+TXN-202-00006,2026-06-18,SaaS Subscriptions invoice - Acme Corp,SaaS Subscriptions,1873.19,REVENUE,SETTLED,Acme Corp,ACH
+TXN-202-00007,2026-07-11,Legal & Compliance - Google Cloud,Legal & Compliance,1281.73,EXPENSE,SETTLED,Google Cloud,ACH
+TXN-202-00008,2026-11-22,Consulting Services invoice - Cyberdyne,Consulting Services,2801.05,REVENUE,SETTLED,Cyberdyne,Wire Transfer
+TXN-202-00009,2026-09-06,Office & Travel - Figma,Office & Travel,601.84,EXPENSE,SETTLED,Figma,ACH
+TXN-202-00010,2026-09-06,Enterprise Licensing invoice - Initech,Enterprise Licensing,4923.41,REVENUE,SETTLED,Initech,Stripe
+TXN-202-00011,2026-07-29,Cloud Infrastructure - Figma,Cloud Infrastructure,472.24,EXPENSE,SETTLED,Figma,Corporate Card
+TXN-202-00012,2026-11-01,Cloud Infrastructure - Gusto Payroll,Cloud Infrastructure,708.23,EXPENSE,SETTLED,Gusto Payroll,Corporate Card
+TXN-202-00013,2026-08-25,Legal & Compliance - Google Cloud,Legal & Compliance,1452.25,EXPENSE,SETTLED,Google Cloud,Corporate Card
+TXN-202-00014,2026-07-13,SaaS Subscriptions invoice - Umbrella Corp,SaaS Subscriptions,1833.95,REVENUE,SETTLED,Umbrella Corp,Corporate Card
+TXN-202-00015,2026-11-10,API Usage invoice - Globex Inc,API Usage,1265.04,REVENUE,SETTLED,Globex Inc,Stripe
+TXN-202-00016,2026-06-24,Cloud Infrastructure - Google Cloud,Cloud Infrastructure,945.79,EXPENSE,PENDING,Google Cloud,Stripe
+TXN-202-00017,2026-07-31,SaaS Subscriptions invoice - Umbrella Corp,SaaS Subscriptions,7930.84,REVENUE,SETTLED,Umbrella Corp,Corporate Card
+TXN-202-00018,2026-08-10,Payroll - Figma,Payroll,5963.66,EXPENSE,SETTLED,Figma,Wire Transfer
+TXN-202-00019,2026-06-27,API Usage invoice - Stark Industries,API Usage,5441.16,REVENUE,SETTLED,Stark Industries,Wire Transfer
+TXN-202-00020,2026-06-14,SaaS Subscriptions invoice - Cyberdyne,SaaS Subscriptions,5658.76,REVENUE,SETTLED,Cyberdyne,Corporate Card
+TXN-202-00021,2026-09-17,Software & Tools - Google Cloud,Software & Tools,1452.04,EXPENSE,SETTLED,Google Cloud,Wire Transfer
+TXN-202-00022,2026-07-04,Office & Travel - Meta Ads,Office & Travel,1217.71,EXPENSE,SETTLED,Meta Ads,Corporate Card
+TXN-202-00023,2026-10-24,Marketing & Ads - Gusto Payroll,Marketing & Ads,1316.45,EXPENSE,SETTLED,Gusto Payroll,Corporate Card
+TXN-202-00024,2026-10-27,Office & Travel - Deloitte Legal,Office & Travel,1177.87,EXPENSE,SETTLED,Deloitte Legal,Wire Transfer
+TXN-202-00025,2026-09-11,Office & Travel - Figma,Office & Travel,910.21,EXPENSE,PENDING,Figma,Wire Transfer
+TXN-202-00026,2026-10-08,Enterprise Licensing invoice - Globex Inc,Enterprise Licensing,6396.84,REVENUE,SETTLED,Globex Inc,Stripe
+TXN-202-00027,2026-09-12,Legal & Compliance - Gusto Payroll,Legal & Compliance,1413.07,EXPENSE,SETTLED,Gusto Payroll,Wire Transfer
+TXN-202-00028,2026-07-19,Software & Tools - Gusto Payroll,Software & Tools,403.40,EXPENSE,PENDING,Gusto Payroll,ACH
+TXN-202-00029,2026-09-03,Enterprise Licensing invoice - Acme Corp,Enterprise Licensing,6323.44,REVENUE,SETTLED,Acme Corp,Stripe
+TXN-202-00030,2026-06-18,API Usage invoice - Umbrella Corp,API Usage,3025.15,REVENUE,SETTLED,Umbrella Corp,Stripe
+TXN-202-00031,2026-11-24,Marketing & Ads - Gusto Payroll,Marketing & Ads,1470.07,EXPENSE,SETTLED,Gusto Payroll,ACH
+TXN-202-00032,2026-10-28,Enterprise Licensing invoice - Cyberdyne,Enterprise Licensing,6037.92,REVENUE,SETTLED,Cyberdyne,Wire Transfer
+TXN-202-00033,2026-09-22,Marketing & Ads - Google Cloud,Marketing & Ads,894.79,EXPENSE,SETTLED,Google Cloud,ACH
+TXN-202-00034,2026-07-30,Legal & Compliance - Google Cloud,Legal & Compliance,970.98,EXPENSE,SETTLED,Google Cloud,Wire Transfer
+TXN-202-00035,2026-10-26,Consulting Services invoice - Stark Industries,Consulting Services,6368.76,REVENUE,SETTLED,Stark Industries,Wire Transfer
+TXN-202-00036,2026-09-02,Consulting Services invoice - Umbrella Corp,Consulting Services,5464.88,REVENUE,SETTLED,Umbrella Corp,Corporate Card
+TXN-202-00037,2026-09-10,API Usage invoice - Globex Inc,API Usage,5203.12,REVENUE,SETTLED,Globex Inc,Stripe
+TXN-202-00038,2026-07-01,Enterprise Licensing invoice - Wayne Enterprises,Enterprise Licensing,8244.84,REVENUE,SETTLED,Wayne Enterprises,Wire Transfer
+TXN-202-00039,2026-12-05,Enterprise Licensing invoice - Globex Inc,Enterprise Licensing,3829.73,REVENUE,SETTLED,Globex Inc,Stripe
+TXN-202-00040,2026-06-26,Cloud Infrastructure - Deloitte Legal,Cloud Infrastructure,946.08,EXPENSE,SETTLED,Deloitte Legal,ACH
+TXN-202-00041,2026-09-13,Consulting Services invoice - Acme Corp,Consulting Services,2090.92,REVENUE,SETTLED,Acme Corp,ACH
+TXN-202-00042,2026-08-08,Consulting Services invoice - Globex Inc,Consulting Services,4843.38,REVENUE,SETTLED,Globex Inc,ACH
+TXN-202-00043,2026-07-18,API Usage invoice - Acme Corp,API Usage,583.51,REVENUE,SETTLED,Acme Corp,Wire Transfer
+TXN-202-00044,2026-11-13,Payroll - Figma,Payroll,6124.36,EXPENSE,SETTLED,Figma,ACH
+TXN-202-00045,2026-11-25,API Usage invoice - Initech,API Usage,2591.87,REVENUE,PENDING,Initech,Wire Transfer
+TXN-202-00046,2026-09-07,SaaS Subscriptions invoice - Stark Industries,SaaS Subscriptions,4014.06,REVENUE,SETTLED,Stark Industries,Corporate Card
+TXN-202-00047,2026-10-09,Enterprise Licensing invoice - Cyberdyne,Enterprise Licensing,7502.56,REVENUE,SETTLED,Cyberdyne,ACH
+TXN-202-00048,2026-07-12,Refund issued to Cyberdyne,Customer Refund,1588.38,REFUND,SETTLED,Cyberdyne,ACH
+TXN-202-00049,2026-06-20,Marketing & Ads - Gusto Payroll,Marketing & Ads,856.52,EXPENSE,PENDING,Gusto Payroll,Wire Transfer
+TXN-202-00050,2026-07-21,SaaS Subscriptions invoice - Cyberdyne,SaaS Subscriptions,956.26,REVENUE,SETTLED,Cyberdyne,Stripe
+TXN-202-00051,2026-06-28,Consulting Services invoice - Initech,Consulting Services,5664.49,REVENUE,SETTLED,Initech,Corporate Card
+TXN-202-00052,2026-10-18,SaaS Subscriptions invoice - Acme Corp,SaaS Subscriptions,3821.29,REVENUE,SETTLED,Acme Corp,Stripe
+TXN-202-00053,2026-10-29,Software & Tools - Deloitte Legal,Software & Tools,653.48,EXPENSE,SETTLED,Deloitte Legal,Wire Transfer
+TXN-202-00054,2026-06-10,API Usage invoice - Umbrella Corp,API Usage,6777.59,REVENUE,SETTLED,Umbrella Corp,Wire Transfer
+TXN-202-00055,2026-11-07,Consulting Services invoice - Globex Inc,Consulting Services,1717.13,REVENUE,SETTLED,Globex Inc,ACH
+TXN-202-00056,2026-10-28,Consulting Services invoice - Stark Industries,Consulting Services,5726.96,REVENUE,SETTLED,Stark Industries,Corporate Card
+TXN-202-00057,2026-07-27,Enterprise Licensing invoice - Umbrella Corp,Enterprise Licensing,6962.05,REVENUE,SETTLED,Umbrella Corp,Corporate Card
+TXN-202-00058,2026-09-29,Software & Tools - Google Cloud,Software & Tools,1004.05,EXPENSE,SETTLED,Google Cloud,Stripe
+TXN-202-00059,2026-09-08,Cloud Infrastructure - Figma,Cloud Infrastructure,417.97,EXPENSE,SETTLED,Figma,Wire Transfer
+TXN-202-00060,2026-08-27,Consulting Services invoice - Stark Industries,Consulting Services,5244.53,REVENUE,SETTLED,Stark Industries,Stripe
+TXN-202-00061,2026-10-18,API Usage invoice - Initech,API Usage,1396.68,REVENUE,SETTLED,Initech,Wire Transfer
+TXN-202-00062,2026-09-09,API Usage invoice - Cyberdyne,API Usage,3012.85,REVENUE,SETTLED,Cyberdyne,Wire Transfer
+TXN-202-00063,2026-11-26,Software & Tools - Datadog,Software & Tools,1425.62,EXPENSE,SETTLED,Datadog,Wire Transfer
+TXN-202-00064,2026-09-27,Cloud Infrastructure - Gusto Payroll,Cloud Infrastructure,1100.73,EXPENSE,SETTLED,Gusto Payroll,Corporate Card
+TXN-202-00065,2026-08-07,Enterprise Licensing invoice - Stark Industries,Enterprise Licensing,3253.25,REVENUE,SETTLED,Stark Industries,Wire Transfer
+TXN-202-00066,2026-11-30,Enterprise Licensing invoice - Stark Industries,Enterprise Licensing,1746.97,REVENUE,SETTLED,Stark Industries,Wire Transfer
+TXN-202-00067,2026-11-13,Software & Tools - Meta Ads,Software & Tools,1510.69,EXPENSE,SETTLED,Meta Ads,Corporate Card
+TXN-202-00068,2026-09-17,SaaS Subscriptions invoice - Stark Industries,SaaS Subscriptions,2525.55,REVENUE,SETTLED,Stark Industries,Corporate Card
+TXN-202-00069,2026-06-14,API Usage invoice - Wayne Enterprises,API Usage,3577.32,REVENUE,SETTLED,Wayne Enterprises,Corporate Card
+TXN-202-00070,2026-12-03,SaaS Subscriptions invoice - Stark Industries,SaaS Subscriptions,5263.80,REVENUE,SETTLED,Stark Industries,Corporate Card
+TXN-202-00071,2026-11-11,Cloud Infrastructure - Figma,Cloud Infrastructure,939.44,EXPENSE,SETTLED,Figma,Corporate Card
+TXN-202-00072,2026-07-26,SaaS Subscriptions invoice - Cyberdyne,SaaS Subscriptions,5730.15,REVENUE,SETTLED,Cyberdyne,Corporate Card
+TXN-202-00073,2026-06-19,Software & Tools - Datadog,Software & Tools,721.17,EXPENSE,SETTLED,Datadog,ACH
+TXN-202-00074,2026-08-05,Enterprise Licensing invoice - Globex Inc,Enterprise Licensing,2562.13,REVENUE,SETTLED,Globex Inc,Corporate Card
+TXN-202-00075,2026-09-24,SaaS Subscriptions invoice - Umbrella Corp,SaaS Subscriptions,8452.67,REVENUE,SETTLED,Umbrella Corp,Stripe
+TXN-202-00076,2026-09-21,Enterprise Licensing invoice - Acme Corp,Enterprise Licensing,6713.66,REVENUE,SETTLED,Acme Corp,Stripe
+TXN-202-00077,2026-09-08,Legal & Compliance - Deloitte Legal,Legal & Compliance,758.75,EXPENSE,SETTLED,Deloitte Legal,Wire Transfer
+TXN-202-00078,2026-07-19,Legal & Compliance - Gusto Payroll,Legal & Compliance,1259.38,EXPENSE,SETTLED,Gusto Payroll,Wire Transfer
+TXN-202-00079,2026-11-08,Cloud Infrastructure - Datadog,Cloud Infrastructure,1436.68,EXPENSE,SETTLED,Datadog,Stripe
+TXN-202-00080,2026-07-28,Software & Tools - Datadog,Software & Tools,398.66,EXPENSE,SETTLED,Datadog,Corporate Card
+TXN-202-00081,2026-10-26,SaaS Subscriptions invoice - Stark Industries,SaaS Subscriptions,841.19,REVENUE,SETTLED,Stark Industries,ACH
+TXN-202-00082,2026-11-13,Office & Travel - AWS,Office & Travel,899.34,EXPENSE,SETTLED,AWS,ACH
+TXN-202-00083,2026-10-29,Marketing & Ads - Gusto Payroll,Marketing & Ads,1135.46,EXPENSE,SETTLED,Gusto Payroll,Wire Transfer
+TXN-202-00084,2026-10-18,Office & Travel - Datadog,Office & Travel,399.72,EXPENSE,SETTLED,Datadog,Stripe
+TXN-202-00085,2026-11-12,API Usage invoice - Wayne Enterprises,API Usage,2623.76,REVENUE,SETTLED,Wayne Enterprises,ACH
+TXN-202-00086,2026-08-11,Cloud Infrastructure - Deloitte Legal,Cloud Infrastructure,1216.27,EXPENSE,SETTLED,Deloitte Legal,Wire Transfer
+TXN-202-00087,2026-11-19,Software & Tools - Meta Ads,Software & Tools,1214.55,EXPENSE,SETTLED,Meta Ads,Wire Transfer
+TXN-202-00088,2026-06-16,Cloud Infrastructure - Meta Ads,Cloud Infrastructure,607.97,EXPENSE,SETTLED,Meta Ads,Wire Transfer
+TXN-202-00089,2026-08-07,SaaS Subscriptions invoice - Stark Industries,SaaS Subscriptions,1080.17,REVENUE,SETTLED,Stark Industries,Stripe
+TXN-202-00090,2026-10-16,API Usage invoice - Umbrella Corp,API Usage,3481.66,REVENUE,SETTLED,Umbrella Corp,ACH
+TXN-202-00091,2026-06-24,Marketing & Ads - AWS,Marketing & Ads,792.50,EXPENSE,PENDING,AWS,ACH
+TXN-202-00092,2026-09-25,Marketing & Ads - Deloitte Legal,Marketing & Ads,1420.98,EXPENSE,PENDING,Deloitte Legal,Corporate Card
+TXN-202-00093,2026-09-17,SaaS Subscriptions invoice - Globex Inc,SaaS Subscriptions,8217.91,REVENUE,SETTLED,Globex Inc,Stripe
+TXN-202-00094,2026-08-07,Consulting Services invoice - Initech,Consulting Services,2733.08,REVENUE,SETTLED,Initech,ACH
+TXN-202-00095,2026-09-24,SaaS Subscriptions invoice - Wayne Enterprises,SaaS Subscriptions,3920.09,REVENUE,SETTLED,Wayne Enterprises,ACH
+TXN-202-00096,2026-09-23,Software & Tools - Google Cloud,Software & Tools,888.55,EXPENSE,SETTLED,Google Cloud,ACH
+TXN-202-00097,2026-07-10,Refund issued to Cyberdyne,Customer Refund,1692.63,REFUND,SETTLED,Cyberdyne,Wire Transfer
+TXN-202-00098,2026-11-04,Marketing & Ads - Deloitte Legal,Marketing & Ads,510.91,EXPENSE,SETTLED,Deloitte Legal,ACH
+TXN-202-00099,2026-11-21,Payroll - Figma,Payroll,4527.87,EXPENSE,SETTLED,Figma,ACH
+TXN-202-00100,2026-06-26,SaaS Subscriptions invoice - Stark Industries,SaaS Subscriptions,8476.46,REVENUE,SETTLED,Stark Industries,ACH
+TXN-202-00101,2026-10-26,Cloud Infrastructure - Google Cloud,Cloud Infrastructure,1160.16,EXPENSE,SETTLED,Google Cloud,Wire Transfer
+TXN-202-00102,2026-08-07,API Usage invoice - Wayne Enterprises,API Usage,8312.29,REVENUE,SETTLED,Wayne Enterprises,Stripe
+TXN-202-00103,2026-10-29,Consulting Services invoice - Acme Corp,Consulting Services,7249.14,REVENUE,SETTLED,Acme Corp,ACH
+TXN-202-00104,2026-08-31,Cloud Infrastructure - Meta Ads,Cloud Infrastructure,1285.02,EXPENSE,SETTLED,Meta Ads,Wire Transfer
+TXN-202-00105,2026-10-06,Consulting Services invoice - Wayne Enterprises,Consulting Services,5610.47,REVENUE,SETTLED,Wayne Enterprises,Stripe
+TXN-202-00106,2026-11-12,API Usage invoice - Wayne Enterprises,API Usage,3913.76,REVENUE,SETTLED,Wayne Enterprises,ACH
+TXN-202-00107,2026-08-21,Marketing & Ads - Gusto Payroll,Marketing & Ads,1423.75,EXPENSE,SETTLED,Gusto Payroll,Stripe
+TXN-202-00108,2026-08-25,SaaS Subscriptions invoice - Acme Corp,SaaS Subscriptions,6578.88,REVENUE,SETTLED,Acme Corp,Wire Transfer
+TXN-202-00109,2026-06-20,Office & Travel - Deloitte Legal,Office & Travel,815.71,EXPENSE,SETTLED,Deloitte Legal,Wire Transfer
+TXN-202-00110,2026-09-16,Software & Tools - Figma,Software & Tools,1004.72,EXPENSE,SETTLED,Figma,Corporate Card
+TXN-202-00111,2026-09-05,Enterprise Licensing invoice - Stark Industries,Enterprise Licensing,1217.96,REVENUE,SETTLED,Stark Industries,ACH
+TXN-202-00112,2026-09-23,SaaS Subscriptions invoice - Umbrella Corp,SaaS Subscriptions,5041.96,REVENUE,SETTLED,Umbrella Corp,Stripe
+TXN-202-00113,2026-10-27,Office & Travel - Google Cloud,Office & Travel,694.70,EXPENSE,PENDING,Google Cloud,ACH
+TXN-202-00114,2026-06-10,Enterprise Licensing invoice - Acme Corp,Enterprise Licensing,2246.16,REVENUE,SETTLED,Acme Corp,ACH
+TXN-202-00115,2026-07-04,Consulting Services invoice - Cyberdyne,Consulting Services,4256.41,REVENUE,SETTLED,Cyberdyne,Wire Transfer
+TXN-202-00116,2026-10-12,Legal & Compliance - Gusto Payroll,Legal & Compliance,1063.60,EXPENSE,SETTLED,Gusto Payroll,Corporate Card
+TXN-202-00117,2026-06-25,Legal & Compliance - Gusto Payroll,Legal & Compliance,1497.68,EXPENSE,SETTLED,Gusto Payroll,Corporate Card
+TXN-202-00118,2026-10-03,Office & Travel - AWS,Office & Travel,643.52,EXPENSE,SETTLED,AWS,Wire Transfer
+TXN-202-00119,2026-09-09,Cloud Infrastructure - Gusto Payroll,Cloud Infrastructure,1385.77,EXPENSE,SETTLED,Gusto Payroll,Wire Transfer
+TXN-202-00120,2026-09-11,Cloud Infrastructure - Datadog,Cloud Infrastructure,1055.72,EXPENSE,SETTLED,Datadog,ACH
+TXN-202-00121,2026-10-29,Payroll - Gusto Payroll,Payroll,2574.94,EXPENSE,SETTLED,Gusto Payroll,Wire Transfer
+TXN-202-00122,2026-09-16,Legal & Compliance - Gusto Payroll,Legal & Compliance,1134.96,EXPENSE,SETTLED,Gusto Payroll,Corporate Card
+TXN-202-00123,2026-07-17,SaaS Subscriptions invoice - Umbrella Corp,SaaS Subscriptions,8489.96,REVENUE,SETTLED,Umbrella Corp,Stripe
+TXN-202-00124,2026-09-24,Consulting Services invoice - Cyberdyne,Consulting Services,8232.53,REVENUE,SETTLED,Cyberdyne,Wire Transfer
+TXN-202-00125,2026-09-11,Cloud Infrastructure - AWS,Cloud Infrastructure,1475.44,EXPENSE,SETTLED,AWS,Wire Transfer
+TXN-202-00126,2026-09-26,Consulting Services invoice - Globex Inc,Consulting Services,8205.44,REVENUE,SETTLED,Globex Inc,ACH
+TXN-202-00127,2026-08-01,Payroll - Meta Ads,Payroll,3845.02,EXPENSE,SETTLED,Meta Ads,ACH
+TXN-202-00128,2026-09-06,Legal & Compliance - Datadog,Legal & Compliance,1390.03,EXPENSE,SETTLED,Datadog,Stripe
+TXN-202-00129,2026-08-15,Payroll - Meta Ads,Payroll,5671.71,EXPENSE,SETTLED,Meta Ads,ACH
+TXN-202-00130,2026-09-15,SaaS Subscriptions invoice - Umbrella Corp,SaaS Subscriptions,2328.88,REVENUE,PENDING,Umbrella Corp,ACH
+TXN-202-00131,2026-09-16,Office & Travel - Figma,Office & Travel,1364.36,EXPENSE,SETTLED,Figma,Wire Transfer
+TXN-202-00132,2026-11-13,Enterprise Licensing invoice - Cyberdyne,Enterprise Licensing,7729.26,REVENUE,SETTLED,Cyberdyne,Wire Transfer
+TXN-202-00133,2026-06-26,Refund issued to Initech,Customer Refund,910.27,REFUND,SETTLED,Initech,Wire Transfer
+TXN-202-00134,2026-11-19,Payroll - Gusto Payroll,Payroll,1909.03,EXPENSE,SETTLED,Gusto Payroll,ACH
+TXN-202-00135,2026-09-10,API Usage invoice - Acme Corp,API Usage,4931.10,REVENUE,SETTLED,Acme Corp,ACH
+TXN-202-00136,2026-11-17,SaaS Subscriptions invoice - Wayne Enterprises,SaaS Subscriptions,4135.72,REVENUE,SETTLED,Wayne Enterprises,Corporate Card
+TXN-202-00137,2026-10-05,SaaS Subscriptions invoice - Globex Inc,SaaS Subscriptions,3008.97,REVENUE,SETTLED,Globex Inc,ACH
+TXN-202-00138,2026-12-04,SaaS Subscriptions invoice - Cyberdyne,SaaS Subscriptions,3607.62,REVENUE,SETTLED,Cyberdyne,Wire Transfer
+TXN-202-00139,2026-07-11,SaaS Subscriptions invoice - Initech,SaaS Subscriptions,3682.55,REVENUE,SETTLED,Initech,Stripe
+TXN-202-00140,2026-07-24,Refund issued to Globex Inc,Customer Refund,1176.27,REFUND,SETTLED,Globex Inc,ACH
+TXN-202-00141,2026-11-11,API Usage invoice - Wayne Enterprises,API Usage,3760.20,REVENUE,SETTLED,Wayne Enterprises,ACH
+TXN-202-00142,2026-07-06,SaaS Subscriptions invoice - Umbrella Corp,SaaS Subscriptions,2568.91,REVENUE,SETTLED,Umbrella Corp,Wire Transfer
+TXN-202-00143,2026-12-02,Marketing & Ads - Gusto Payroll,Marketing & Ads,749.62,EXPENSE,SETTLED,Gusto Payroll,ACH
+TXN-202-00144,2026-07-29,Payroll - Figma,Payroll,6265.47,EXPENSE,SETTLED,Figma,Wire Transfer
+TXN-202-00145,2026-06-23,API Usage invoice - Cyberdyne,API Usage,1295.05,REVENUE,SETTLED,Cyberdyne,Stripe
+TXN-202-00146,2026-10-22,Consulting Services invoice - Acme Corp,Consulting Services,727.07,REVENUE,SETTLED,Acme Corp,Corporate Card
+TXN-202-00147,2026-09-27,Payroll - AWS,Payroll,3386.10,EXPENSE,SETTLED,AWS,Stripe
+TXN-202-00148,2026-10-25,Software & Tools - Datadog,Software & Tools,472.46,EXPENSE,SETTLED,Datadog,Wire Transfer
+TXN-202-00149,2026-10-31,SaaS Subscriptions invoice - Wayne Enterprises,SaaS Subscriptions,5163.23,REVENUE,SETTLED,Wayne Enterprises,Stripe
+TXN-202-00150,2026-10-04,Marketing & Ads - Datadog,Marketing & Ads,1282.70,EXPENSE,SETTLED,Datadog,ACH
+TXN-202-00151,2026-08-15,Enterprise Licensing invoice - Umbrella Corp,Enterprise Licensing,3376.49,REVENUE,SETTLED,Umbrella Corp,Corporate Card
+TXN-202-00152,2026-07-14,Office & Travel - AWS,Office & Travel,472.93,EXPENSE,SETTLED,AWS,Wire Transfer
+TXN-202-00153,2026-07-30,SaaS Subscriptions invoice - Wayne Enterprises,SaaS Subscriptions,4328.11,REVENUE,SETTLED,Wayne Enterprises,Stripe
+TXN-202-00154,2026-11-18,Payroll - Gusto Payroll,Payroll,6051.57,EXPENSE,SETTLED,Gusto Payroll,Stripe
+TXN-202-00155,2026-11-19,API Usage invoice - Cyberdyne,API Usage,4361.30,REVENUE,SETTLED,Cyberdyne,Corporate Card
+TXN-202-00156,2026-11-12,Legal & Compliance - AWS,Legal & Compliance,417.41,EXPENSE,SETTLED,AWS,Stripe
+TXN-202-00157,2026-08-05,Payroll - Figma,Payroll,3444.89,EXPENSE,SETTLED,Figma,Wire Transfer
+TXN-202-00158,2026-10-10,SaaS Subscriptions invoice - Cyberdyne,SaaS Subscriptions,3088.33,REVENUE,SETTLED,Cyberdyne,ACH
+TXN-202-00159,2026-11-25,Cloud Infrastructure - Meta Ads,Cloud Infrastructure,526.09,EXPENSE,SETTLED,Meta Ads,Corporate Card
+TXN-202-00160,2026-11-02,API Usage invoice - Acme Corp,API Usage,4770.37,REVENUE,SETTLED,Acme Corp,Wire Transfer
+TXN-202-00161,2026-10-17,Marketing & Ads - Google Cloud,Marketing & Ads,1455.63,EXPENSE,SETTLED,Google Cloud,Wire Transfer
+TXN-202-00162,2026-10-05,SaaS Subscriptions invoice - Acme Corp,SaaS Subscriptions,1298.24,REVENUE,SETTLED,Acme Corp,Wire Transfer
+TXN-202-00163,2026-07-16,SaaS Subscriptions invoice - Wayne Enterprises,SaaS Subscriptions,4326.48,REVENUE,SETTLED,Wayne Enterprises,Corporate Card
+TXN-202-00164,2026-06-26,Cloud Infrastructure - Deloitte Legal,Cloud Infrastructure,673.83,EXPENSE,SETTLED,Deloitte Legal,Stripe
+TXN-202-00165,2026-08-29,Enterprise Licensing invoice - Umbrella Corp,Enterprise Licensing,6183.67,REVENUE,SETTLED,Umbrella Corp,Stripe
+TXN-202-00166,2026-10-20,Consulting Services invoice - Wayne Enterprises,Consulting Services,4143.08,REVENUE,SETTLED,Wayne Enterprises,Wire Transfer
+TXN-202-00167,2026-09-30,Office & Travel - Meta Ads,Office & Travel,927.67,EXPENSE,SETTLED,Meta Ads,ACH
+TXN-202-00168,2026-11-28,Cloud Infrastructure - Google Cloud,Cloud Infrastructure,1067.03,EXPENSE,SETTLED,Google Cloud,Wire Transfer
+TXN-202-00169,2026-09-14,Office & Travel - Meta Ads,Office & Travel,1014.79,EXPENSE,SETTLED,Meta Ads,Stripe
+TXN-202-00170,2026-12-05,Office & Travel - Gusto Payroll,Office & Travel,770.84,EXPENSE,SETTLED,Gusto Payroll,Wire Transfer
+TXN-202-00171,2026-08-01,Enterprise Licensing invoice - Initech,Enterprise Licensing,2683.88,REVENUE,SETTLED,Initech,ACH
+TXN-202-00172,2026-09-20,Enterprise Licensing invoice - Initech,Enterprise Licensing,2079.25,REVENUE,SETTLED,Initech,ACH
+TXN-202-00173,2026-08-19,Consulting Services invoice - Wayne Enterprises,Consulting Services,1731.82,REVENUE,SETTLED,Wayne Enterprises,ACH
+TXN-202-00174,2026-06-14,SaaS Subscriptions invoice - Wayne Enterprises,SaaS Subscriptions,493.59,REVENUE,SETTLED,Wayne Enterprises,Corporate Card
+TXN-202-00175,2026-11-19,Legal & Compliance - Datadog,Legal & Compliance,1086.23,EXPENSE,SETTLED,Datadog,Wire Transfer
+TXN-202-00176,2026-07-23,Enterprise Licensing invoice - Initech,Enterprise Licensing,1015.07,REVENUE,SETTLED,Initech,Corporate Card
+TXN-202-00177,2026-09-13,Payroll - Deloitte Legal,Payroll,4844.88,EXPENSE,SETTLED,Deloitte Legal,Stripe
+TXN-202-00178,2026-07-07,Payroll - Deloitte Legal,Payroll,4771.58,EXPENSE,SETTLED,Deloitte Legal,Stripe
+TXN-202-00179,2026-10-09,Consulting Services invoice - Initech,Consulting Services,6062.49,REVENUE,SETTLED,Initech,ACH
+TXN-202-00180,2026-08-28,Enterprise Licensing invoice - Cyberdyne,Enterprise Licensing,3251.69,REVENUE,SETTLED,Cyberdyne,ACH
