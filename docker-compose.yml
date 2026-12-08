@@ -14,10 +14,13 @@ services:
       retries: 5
 
   backend:
-    build: ./backend
+    build:
+      context: .           # repo root — gives Docker access to both backend/ and dataset/
+      dockerfile: backend/Dockerfile
     environment:
       DATABASE_URL: postgresql+psycopg2://postgres:${POSTGRES_PASSWORD:-changeme}@db:5432/finblackbox
       USE_SQLITE_FALLBACK: "false"
+      ENVIRONMENT: ${ENVIRONMENT:-development}
       JWT_SECRET_KEY: ${JWT_SECRET_KEY:-replace-with-strong-secret}
       GEMINI_API_KEY: ${GEMINI_API_KEY:-}
       CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5174,http://localhost}

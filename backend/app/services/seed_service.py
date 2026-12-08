@@ -11,7 +11,19 @@ from app.core.security import hash_password
 from app.models.transaction import Transaction
 from app.models.user import User
 
-DATASET_PATH = Path(__file__).resolve().parents[3] / "dataset" / "scenario_cashflow_problem.csv"
+# Resolve dataset path.
+# In Docker (WORKDIR /app, build context = repo root):
+#   seed_service.py → /app/app/services/  → parents[1] = /app → /app/dataset/
+# In local dev (backend/app/services/):
+#   seed_service.py → backend/app/services/ → parents[1] = backend/ → no dataset there
+#   so we walk up one more level to the repo root if needed.
+_HERE = Path(__file__).resolve().parent      # …/services
+_APP_ROOT = _HERE.parents[1]                 # /app  (Docker) or backend/  (local)
+_DATASET_DIR = _APP_ROOT / "dataset"
+if not _DATASET_DIR.exists():
+    # Local dev: dataset/ lives at repo root, one level above backend/
+    _DATASET_DIR = _APP_ROOT.parent / "dataset"
+DATASET_PATH = _DATASET_DIR / "scenario_cashflow_problem.csv"
 
 
 def make_fingerprint(tx_date: date, amount: Decimal, description: str, tx_type: str) -> str:
